@@ -1,4 +1,4 @@
-Welcome to the commonbike-documentation wiki!
+WE ARE ON A MISSION TO CREATE OPEN SOURCE LOCKS and BIKE SHARING
 
 Meteor responsive site
 
