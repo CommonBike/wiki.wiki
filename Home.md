@@ -9,10 +9,10 @@ See google doc: [Open bike locker](https://docs.google.com/document/d/1h7IK5KdHY
 Play video to see it in action:
 [![Video of open](http://payload303.cargocollective.com/1/16/517149/8369462/open-bike-press_670.jpg)](https://youtu.be/0ZEWwDPVnrg)
 
-![Web of the university bicycle share for students](https://cloud.githubusercontent.com/assets/8550349/5425915/ee90a994-832e-11e4-806e-a7e17242594d.png "Cycling Faculty student bicycle share")
+![open bike locker](http://www.commonbike.com/wp-content/uploads/2016/07/bike-locker-DSC_6348-830x552.jpg)
 
 ### Second city - .....
-Community run system with about 10 bicycles in ..
+n ..
 
 Demo
 ---------
