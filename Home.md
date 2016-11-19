@@ -1,3 +1,36 @@
+# CommonBike - Open source bike sharing
+
+We are on a mission to create open bike sharing.
+We also develop open bike lockers to park your bike securely.
+
+- [Go.Common.Bike app](http://go.common.bike)
+- [Project website](http://common.bike)
+
+## Contents
+
+- [Demo](#1-demo)
+- [Development](#2-development)
+- [Bike locker](#3-Bike locker)
+- [Future plans](#4-future-plans)
+
+## 1. Demo
+
+Go to [common.bike](https://app.common.bike) for a live demo.
+
+## 2. Development
+
+see [CommonBike site readme](https://github.com/CommonBike/commonbike-site/blob/develop/README.md)
+
+## 3. Bike locker
+
+## 4. Future plans
+
+To be continued.
+
+
+
+
+
 WE ARE ON A MISSION TO CREATE OPEN SOURCE LOCKS and BIKE SHARING
 
 Meteor responsive site
