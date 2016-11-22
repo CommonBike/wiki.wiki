@@ -11,10 +11,11 @@ We also develop [open source bike-lockers](Bike-locker) to park your bike secure
 
 ## Contents
 
-- [Road map](#1-road-map) 
-- [Development](#2-development)
-- [How to contribute](#3-how-to-contribute)
-- [Future plans](#4-future-plans)
+- [Road map](#1-road-map)
+- [Architecture](#2-architecture)
+- [Development](#3-development)
+- [How to contribute](#4-how-to-contribute)
+- [Future plans](#5-future-plans)
 
 
 
@@ -39,7 +40,23 @@ The design of this main flow can be viewed in [design pdf](https://github.com/Co
 
 More information about the design: [CommonBike Design style guide](Design-style-guide)
 
-## 2. Development
+## 2. Architecture
+
+### Software
+Backend: NodeJS, ...
+Frontend: JavaSript, React, ... 
+
+### Data structure - main objects
+**Person**: Natural persons and legal persons (organizations)  who want to use bike sharing. A person has a status: [new] [active] [ended] [blocked]. Status [active] is required to use the full service.
+**Contract:** A person needs a contract to use bikes. The contract defines the relationship between the person and the (membership)provider. Each contract has a ContractOwner (a Person) wich is responsible for all users on his contract. He is responsible for the payment. A contractOwner can invite other persons on his contract to use the service. For example a company who allows staff to use the bikes or family members biking together on one contract. A contract has an ContractType.
+**ContractType** defines the  fleets of resources [fleets] people may use. ContractType also defines the rates (price of bike use).
+**Fleet** is a collection of resources (bikes). A resource is in (exactly) one fleet.
+**Resource** is an item that is for rent (bike).
+**Location** is a spot where bikes can be.
+
+
+
+## 3. Development
 
 see [CommonBike site readme](https://github.com/CommonBike/commonbike-site/blob/develop/README.md)
 Read [deployment instructions](https://github.com/CommonBike/commonbike-site/blob/develop/DEPLOY.md)
@@ -49,7 +66,7 @@ Get the code. Clone the git repository and check out the latest release  to be c
 
 
 
-## 3. How to contribute
+## 4. How to contribute
 CommonBike is 100 % open source. Everything is owned and maintained by the CommonBike community.
 You are welcome to join and we hope you can contribute.
 
@@ -60,9 +77,7 @@ We use Slack for project communication
 
 We organize hackatons en meetups for community members to meet each other in real live and to party. We organise this with [permanent future lab](https://permanentfuturelab.wiki/wiki/Permanent_Future_Lab_Wiki), [Seats2meet](https://seats2meet.com) and [Permanent beta](http://www.permanentbeta.nl).
 
-## 4. Future plans
-
-To be continued.
+## 5. Future plans
 
 
 Play video to see an example:
