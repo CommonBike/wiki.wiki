@@ -1,6 +1,6 @@
 # CommonBike - Open source bike sharing
 
-We are on a mission to create open bike sharing. CommonBike is able to connect to electronic (blue tooth) bike locks and can also be used in a staffed situation where an employee hand over the bike (or bike key).
+We are on a mission to create open bike sharing. CommonBike is able to connect to electronic (blue tooth) bike locks so people can unlock the bike with their phone. CommonBike can also be used in a staffed situation where an employee hand over the bike (or bike key).
 
 Go to [common.bike](https://common.bike) for a live demo and click "Hoe werkt dit" to reach our [Project website](http://commonbike.com) mainly in Dutch unfortunately.
 
