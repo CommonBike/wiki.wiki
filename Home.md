@@ -1,6 +1,6 @@
 # CommonBike - Open source bike sharing
 
-We are on a mission to create open bike sharing. CommonBike is able to connect to electronic (bluetooth) bike locks so people can unlock bikes with their phone. CommonBike can also be used in a staffed situation where an employee hand over the bike (or bike key).
+We are on a mission to create open bike sharing. CommonBike is able to connect to electronic (bluetooth) bike locks so people can unlock bikes with their phone. CommonBike can also be used in a staffed situation where an employee hands over the bike (or bike key).
 
 Go to [common.bike](https://common.bike) for a live demo and click "Hoe werkt dit" to reach our [Project website](http://commonbike.com) mainly in Dutch unfortunately.
 
@@ -58,7 +58,7 @@ Github is where we keep all our results
 Trello is our scrum board
 We use Slack for project communication
 
-We organize hackatons en meetups for community members to meet each other in real live and to party. We organise this with [permanent future lab(https://permanentfuturelab.wiki/wiki/Permanent_Future_Lab_Wiki), [Seats2meet](https://seats2meet.com) and [Permanent beta](http://www.permanentbeta.nl).
+We organize hackatons en meetups for community members to meet each other in real live and to party. We organise this with [permanent future lab](https://permanentfuturelab.wiki/wiki/Permanent_Future_Lab_Wiki), [Seats2meet](https://seats2meet.com) and [Permanent beta](http://www.permanentbeta.nl).
 
 ## 4. Future plans
 
