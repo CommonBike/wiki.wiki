@@ -13,7 +13,7 @@ We also develop [open source bike-lockers](Bike-locker) to park your bike secure
 
 - [Road map](#1-road-map) 
 - [Development](#2-development)
-- [How to contribute](#3-How to contribute)
+- [How to contribute](#3-how-to-contribute)
 - [Future plans](#4-future-plans)
 
 ## 1. Road map
@@ -50,7 +50,7 @@ Github is where we keep all our results
 Trello is our scrum board
 We use Slack for project communication
 
-We organize hackatons en meetups for community members to meet each other. We organise this with [permanent future lab(https://permanentfuturelab.wiki/wiki/Permanent_Future_Lab_Wiki), [Seats2meet](https://seats2meet.com) and [Permanent beta](http://www.permanentbeta.nl).
+We organize hackatons en meetups for community members to meet each other in real live and to party. We organise this with [permanent future lab(https://permanentfuturelab.wiki/wiki/Permanent_Future_Lab_Wiki), [Seats2meet](https://seats2meet.com) and [Permanent beta](http://www.permanentbeta.nl).
 
 ## 4. Future plans
 
