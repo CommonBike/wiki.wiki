@@ -6,7 +6,7 @@ Go to [common.bike](https://common.bike) for a live demo and click "Hoe werkt di
 
 We currently work on an MVP (Minimal loveable product). We will start to try and use CommonBike with 100 users near a Dutch intercity railway station soon. You can sign up for this trial now on [common.bike](https://common.bike).
  
-We also develop [open source bike-lockers](/Bike-locker) to park your bike securely.
+We also develop [open source bike-lockers](Bike-locker) to park your bike securely.
 
 
 ## Contents
