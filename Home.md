@@ -13,21 +13,20 @@ We also develop [open source bike-lockers](Bike-locker) to park your bike secure
 
 - [Road map](#1-road-map) 
 - [Development](#2-development)
-- [Bike locker](#3-bike-locker)
-- [Future plans](#4-future-plans)
+- [Future plans](#3-future-plans)
 
 ## 1. Road map
 
-1 Create an MVP for the staffed situation  (to be finished December 2016)
-2 Try with 100 people (you can sign up already) (December 2016 - February 2017)
-3 Add a connection for the AXA e-lock so people can unlock the bike with their phone
-4 Improve and add functionality with the community
+1 Create an MVP for the staffed situation (to be finished December 2016).
+2 Try with 100 people (you can sign up already) (December 2016 - February 2017).
+3 Add a connection for the AXA e-lock so people can unlock the bike with their phone.
+4 Improve and add functionality with the community.
 
-### MVP Flow + design
+### Flow + design
 
-**Main flow**
+**Main flow for MVP**
 * Person signs up with Google-, Twitter- or Github account. Or signs up with e-mail + password.
-* Administrator authorizes Person to use the service
+* Administrator authorises Person to use the service
 * Person chooses a location "Waar wil je fietsen?"
 * Person picks a bike from the list available bikes on that location.
 * Person confirms he wants to book the bike now.
@@ -35,14 +34,15 @@ We also develop [open source bike-lockers](Bike-locker) to park your bike secure
 
 The design of this main flow can be viewed in [design pdf](https://github.com/CommonBike/wiki/blob/master/images/COM.001_app_commonbike_01%20(1).pdf)
 
+More information about the design: [CommonBike Design style guide](Design-style-guide)
 
 ## 2. Development
 
 see [CommonBike site readme](https://github.com/CommonBike/commonbike-site/blob/develop/README.md)
 
-## 3. Bike locker
 
-## 4. Future plans
+
+## 3. Future plans
 
 To be continued.
 
