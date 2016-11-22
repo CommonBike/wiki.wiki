@@ -53,8 +53,7 @@ Frontend: JavaSript, React, ...
 * **Fleet** is a collection of resources (bikes). A resource is in (exactly) one fleet.
 * **Resource** is an item that is for rent (bike).
 * **Location** is a spot where bikes can be.
-
-
+![structure](https://github.com/CommonBike/wiki/blob/master/images/Commonbike%20data%20structuur.jpg)
 
 ## 3. Development
 
