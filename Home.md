@@ -47,12 +47,12 @@ Backend: NodeJS, ...
 Frontend: JavaSript, React, ... 
 
 ### Data structure - main objects
-**Person**: Natural persons and legal persons (organizations)  who want to use bike sharing. A person has a status: [new] [active] [ended] [blocked]. Status [active] is required to use the full service.
-**Contract:** A person needs a contract to use bikes. The contract defines the relationship between the person and the (membership)provider. Each contract has a ContractOwner (a Person) wich is responsible for all users on his contract. He is responsible for the payment. A contractOwner can invite other persons on his contract to use the service. For example a company who allows staff to use the bikes or family members biking together on one contract. A contract has an ContractType.
-**ContractType** defines the  fleets of resources [fleets] people may use. ContractType also defines the rates (price of bike use).
-**Fleet** is a collection of resources (bikes). A resource is in (exactly) one fleet.
-**Resource** is an item that is for rent (bike).
-**Location** is a spot where bikes can be.
+* **Person**: Natural persons and legal persons (organizations)  who want to use bike sharing. A person has a status: [new] [active] [ended] [blocked]. Status [active] is required to use the full service.
+* **Contract:** A person needs a contract to use bikes. The contract defines the relationship between the person and the (membership)provider. Each contract has a ContractOwner (a Person) wich is responsible for all users on his contract. He is responsible for the payment. A contractOwner can invite other persons on his contract to use the service. For example a company who allows staff to use the bikes or family members biking together on one contract. A contract has an ContractType.
+* **ContractType** defines the  fleets of resources [fleets] Persons may use. ContractType also defines the rates (price of bike use).
+* **Fleet** is a collection of resources (bikes). A resource is in (exactly) one fleet.
+* **Resource** is an item that is for rent (bike).
+* **Location** is a spot where bikes can be.
 
 
 
