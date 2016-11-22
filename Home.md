@@ -18,10 +18,10 @@ We also develop [open source bike-lockers](Bike-locker) to park your bike secure
 
 ## 1. Road map
 
-1 Create an MVP for the staffed situation (to be finished December 2016).
-2 Try-out with 100 people (you can sign up) (December 2016 - February 2017).
-3 Add a connection for the AXA e-lock so people can unlock the bike with their phone.
-4 Improve and add functionality with the community.
+1. Create an MVP for the staffed situation (to be finished December 2016)
+2. Try-out with 100 people (you can sign up) (December 2016 - February 2017)
+3. Add a connection for the AXA e-lock so people can unlock the bike with their phone
+4. Improve and add functionality with the community
 
 ### Flow + design
 
