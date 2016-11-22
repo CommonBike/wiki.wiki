@@ -1,6 +1,6 @@
 # CommonBike - Open source bike sharing
 
-We are on a mission to create open bike sharing. CommonBike is able to connect to electronic (blue tooth) bike locks so people can unlock the bike with their phone. CommonBike can also be used in a staffed situation where an employee hand over the bike (or bike key).
+We are on a mission to create open bike sharing. CommonBike is able to connect to electronic (bluetooth) bike locks so people can unlock bikes with their phone. CommonBike can also be used in a staffed situation where an employee hand over the bike (or bike key).
 
 Go to [common.bike](https://common.bike) for a live demo and click "Hoe werkt dit" to reach our [Project website](http://commonbike.com) mainly in Dutch unfortunately.
 
@@ -13,12 +13,13 @@ We also develop [open source bike-lockers](Bike-locker) to park your bike secure
 
 - [Road map](#1-road-map) 
 - [Development](#2-development)
-- [Future plans](#3-future-plans)
+- [How to contribute](#3-How to contribute)
+- [Future plans](#4-future-plans)
 
 ## 1. Road map
 
 1 Create an MVP for the staffed situation (to be finished December 2016).
-2 Try with 100 people (you can sign up already) (December 2016 - February 2017).
+2 Try-out with 100 people (you can sign up) (December 2016 - February 2017).
 3 Add a connection for the AXA e-lock so people can unlock the bike with their phone.
 4 Improve and add functionality with the community.
 
@@ -26,7 +27,7 @@ We also develop [open source bike-lockers](Bike-locker) to park your bike secure
 
 **Main flow for MVP**
 * Person signs up with Google-, Twitter- or Github account. Or signs up with e-mail + password.
-* Administrator authorises Person to use the service
+* Administrator authorizes Person to use the service
 * Person chooses a location "Waar wil je fietsen?"
 * Person picks a bike from the list available bikes on that location.
 * Person confirms he wants to book the bike now.
@@ -40,9 +41,18 @@ More information about the design: [CommonBike Design style guide](Design-style-
 
 see [CommonBike site readme](https://github.com/CommonBike/commonbike-site/blob/develop/README.md)
 
+## 3. How to contribute
+CommonBike is 100 % open source. Everything is owned and maintained by the CommonBike community.
+You are welcome to join and we hope you can contribute.
 
+We use several channels to communicate about the development:
+Github is where we keep all our results
+Trello is our scrum board
+We use Slack for project communication
 
-## 3. Future plans
+We organize hackatons en meetups for community members to meet each other. We organise this with [permanent future lab(https://permanentfuturelab.wiki/wiki/Permanent_Future_Lab_Wiki), [Seats2meet](https://seats2meet.com) and [Permanent beta](http://www.permanentbeta.nl).
+
+## 4. Future plans
 
 To be continued.
 
