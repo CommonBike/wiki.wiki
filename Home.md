@@ -16,6 +16,8 @@ We also develop [open source bike-lockers](Bike-locker) to park your bike secure
 - [How to contribute](#3-how-to-contribute)
 - [Future plans](#4-future-plans)
 
+
+
 ## 1. Road map
 
 1. Create an MVP for the staffed situation (to be finished December 2016)
@@ -40,6 +42,12 @@ More information about the design: [CommonBike Design style guide](Design-style-
 ## 2. Development
 
 see [CommonBike site readme](https://github.com/CommonBike/commonbike-site/blob/develop/README.md)
+Read [deployment instructions](https://github.com/CommonBike/commonbike-site/blob/develop/DEPLOY.md)
+
+### Setting up the development environment
+Get the code. Clone the git repository and check out the latest release  to be continued .. ...
+
+
 
 ## 3. How to contribute
 CommonBike is 100 % open source. Everything is owned and maintained by the CommonBike community.
