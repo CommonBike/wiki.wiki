@@ -55,6 +55,11 @@ Frontend: JavaSript, React, ...
 * **Location** is a spot where bikes can be.
 ![structure](https://github.com/CommonBike/wiki/blob/master/images/Commonbike%20data%20structuur.jpg)
 
+### Roles
+* member
+* admin
+* provider 
+
 ## 3. Development
 
 see [CommonBike site readme](https://github.com/CommonBike/commonbike-site/blob/develop/README.md)
