@@ -1,11 +1,12 @@
 # CommonBike - Open source bike sharing
 
-We are on a mission to create open bike sharing.
-Go to [common.bike](https://common.bike) for a live demo and click "Hoe werkt dit"to reach our [Project website](http://commonbike.com) which has a lot off Dutch text unfortunately.
+We are on a mission to create open bike sharing. CommonBike is able to connect to electronic (blue tooth) bike locks and can also be used in a staffed situation where an employee hand over the bike (or bike key).
 
-We currently work on an MVP (Minimal loveable product). We will start to try and use CommonBike with 100 users near a Dutch intercity railway station soon.
+Go to [common.bike](https://common.bike) for a live demo and click "Hoe werkt dit" to reach our [Project website](http://commonbike.com) which has a lot off Dutch text unfortunately.
+
+We currently work on an MVP (Minimal loveable product). We will start to try and use CommonBike with 100 users near a Dutch intercity railway station soon. You can sign up for this trial now on [common.bike](https://common.bike).
  
-We also develop open bike lockers to park your bike securely.
+We also develop open source bike-lockers to park your bike securely.
 
 
 ## Contents
