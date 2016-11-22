@@ -1,10 +1,12 @@
 # CommonBike - Open source bike sharing
 
 We are on a mission to create open bike sharing.
+Go to [common.bike](https://common.bike) for a live demo and click "Hoe werkt dit"to reach our [Project website](http://commonbike.com) which has a lot off Dutch text unfortunately.
+
+We currently work on an MVP (Minimal loveable product). We will start to try and use CommonBike with 100 users near a Dutch intercity railway station soon.
+ 
 We also develop open bike lockers to park your bike securely.
 
-- [Go.Common.Bike app](http://go.common.bike)
-- [Project website](http://common.bike)
 
 ## Contents
 
@@ -24,6 +26,10 @@ see [CommonBike site readme](https://github.com/CommonBike/commonbike-site/blob/
 ## 3. Bike locker
 
 ## 4. Future plans
+## Road map
+### MVP @ design
+
+[design pdf](https://github.com/CommonBike/wiki/blob/master/images/COM.001_app_commonbike_01%20(1).pdf)
 
 To be continued.
 
