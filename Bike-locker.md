@@ -1,3 +1,6 @@
+
+
+
 Open bike lock hardware is based on Sodiac One arduino compatible hardware
 Open bike locker uses [Thingsnetwork.org LoraWan](https://www.thethingsnetwork.org/) for communication. 
 
