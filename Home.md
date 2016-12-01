@@ -75,11 +75,14 @@ CommonBike is 100 % open source. Everything is owned and maintained by the Commo
 You are welcome to join and we hope you can contribute.
 
 We use several channels to communicate about the development:
-Github is where we keep all our results
-Trello is our scrum board
-We use Slack for project communication
+
+- Github is where we keep all our results
+- Trello is our scrum board
+- We use Slack for project communication
 
 We organize hackatons en meetups for community members to meet each other in real live and to party. We organise this with [permanent future lab](https://permanentfuturelab.wiki/wiki/Permanent_Future_Lab_Wiki), [Seats2meet](https://seats2meet.com) and [Permanent beta](http://www.permanentbeta.nl).
+
+See **[How to participate](How-to-participate)** for all information about the ways you can participate.
 
 ## 5. Future plans
 
