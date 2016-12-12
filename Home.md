@@ -13,9 +13,9 @@ We also develop [open source bike-lockers](Bike-locker) to park your bike secure
 
 - [Road map](#1-road-map)
 - [Architecture](#2-architecture)
-- [How Common.Bike works] 
-- [Development](#3-development)
-- [How to contribute](#4-how-to-contribute)
+- [How Common.Bike works] (#3-how-commonbike-works)
+- [Development](#4-development)
+- [How to contribute](#5-how-to-contribute)
 - [Future plans](#5-future-plans)
 
 
@@ -76,7 +76,7 @@ Deze URL's zijn nieuw:
 go.common.bike/location/
 go.common.bike/locatie/:locationId
 
-## 3. Development
+## 4. Development
 
 see [CommonBike site readme](https://github.com/CommonBike/commonbike-site/blob/develop/README.md)
 Read [deployment instructions](https://github.com/CommonBike/commonbike-site/blob/develop/DEPLOY.md)
@@ -86,7 +86,7 @@ Get the code. Clone the git repository and check out the latest release  to be c
 
 
 
-## 4. How to contribute
+## 5. How to contribute
 CommonBike is 100 % open source. Everything is owned and maintained by the CommonBike community.
 You are welcome to join and we hope you can contribute.
 
@@ -100,7 +100,7 @@ We organize hackatons en meetups for community members to meet each other in rea
 
 See **[How to participate](How-to-participate)** for all information about the ways you can participate.
 
-## 5. Future plans
+## 6. Future plans
 
 
 Play video to see an example:
