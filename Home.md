@@ -2,7 +2,7 @@
 
 We are on a mission to create open bike sharing. CommonBike is able to connect to electronic (bluetooth) bike locks so people can unlock bikes with their phone. CommonBike can also be used in a staffed situation where an employee hands over the bike (or bike key).
 
-Go to [common.bike](https://common.bike) for a live demo and click "Hoe werkt dit" to reach our [Project website](http://commonbike.com) mainly in Dutch unfortunately.
+Go to [common.bike](https://common.bike) for a live demo and click "Hoe werkt dit" to reach our [Project website](http://commonbike.com) mainly in Dutch unfortunately. [E-mail news letter December 2016](http://eepurl.com/cl8DQL)
 
 We currently work on an MVP (Minimal loveable product). We will start to try and use CommonBike with 100 users near a Dutch intercity railway station soon. You can sign up for this trial now on [common.bike](https://common.bike).
  
