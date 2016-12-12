@@ -63,7 +63,9 @@ Frontend: JavaSript, React, ...
 
 ## 3. How Common.Bike works
 
-UPDATE: Beheerders kunnen [fietsen per locatie] beheren.
+
+UPDATE: Admins can manage [bikes at a location = [fietsen per locatie]  
+Beheerders kunnen [fietsen per locatie] beheren.
 
 Hoe dit werkt:
 
@@ -74,7 +76,7 @@ Voeg nieuwe fietsen toe door te klikken op Nieuwe fiets
 Deze URL's zijn nieuw:
 
 go.common.bike/location/
-go.common.bike/locatie/:locationId
+go.common.bike/location/:locationId
 
 ## 4. Development
 
