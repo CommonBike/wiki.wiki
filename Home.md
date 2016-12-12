@@ -13,6 +13,7 @@ We also develop [open source bike-lockers](Bike-locker) to park your bike secure
 
 - [Road map](#1-road-map)
 - [Architecture](#2-architecture)
+- [How Common.Bike works] 
 - [Development](#3-development)
 - [How to contribute](#4-how-to-contribute)
 - [Future plans](#5-future-plans)
@@ -59,6 +60,21 @@ Frontend: JavaSript, React, ...
 * member
 * admin
 * provider 
+
+## 3. How Common.Bike works
+
+UPDATE: Beheerders kunnen [fietsen per locatie] beheren.
+
+Hoe dit werkt:
+
+Log in op common.bike
+Ga naar go.common.bike/admin
+Klik op de knop Info bij een locatie
+Voeg nieuwe fietsen toe door te klikken op Nieuwe fiets
+Deze URL's zijn nieuw:
+
+go.common.bike/location/
+go.common.bike/locatie/:locationId
 
 ## 3. Development
 
