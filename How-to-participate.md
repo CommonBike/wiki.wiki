@@ -20,6 +20,8 @@ Specific repositories:
 
 - App: [/commonbike-site](https://github.com/CommonBike/commonbike-site)
 - Documentation: [/CommonBike/wiki/wiki](https://github.com/CommonBike/wiki/wiki)
+- Issue tracker: [Github issue tracker](https://github.com/CommonBike/commonbike-site/issues)
+- project information website: [commonbike.com](http://www.commonbike.com)
 
 ## Shared plan
 
