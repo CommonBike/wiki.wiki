@@ -2,7 +2,7 @@
 
 _preliminary version - please help to improve_
 
-People need bikeCoins to book and ride a CommonBike.
+People need (or can use) bikeCoins to book and ride a CommonBike.
 
 CommonBike has to have an administration: the bike coin ledger.
 It would be great to move this ledger to the blockchain in the (near) future, but for now we use the commonbike (foundation) as a trusted party. So the ledger is on the common.bike server.
