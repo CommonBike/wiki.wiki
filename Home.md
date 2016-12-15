@@ -8,7 +8,7 @@ We currently work on an MVP (Minimal loveable product). We will start to try and
  
 We also develop [open source bike-lockers](Bike-locker) to park your bike securely.
 
-We hope you will you us with the development. We use [GitHub issue tracker](https://github.com/CommonBike/commonbike-site/issues), Slack and Trello, 
+We hope you will help you us with the development. We use [GitHub issue tracker](https://github.com/CommonBike/commonbike-site/issues), Slack and Trello, 
 
 ## Contents
 
