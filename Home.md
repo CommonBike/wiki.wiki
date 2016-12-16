@@ -64,20 +64,21 @@ Frontend: JavaSript, React, ...
 
 ## 3. How Common.Bike works
 
+### Introduction
 
-UPDATE: Admins can manage [bikes at a location = [fietsen per locatie]  
-Beheerders kunnen [fietsen per locatie] beheren.
+The CommonBike app is easy to use for every user. If you want a bike you just open the app and check in on the nearest one. If you want to rent or share your bike you simply add your bike and people will start to use it.
 
-Hoe dit werkt:
+### User App
 
-Log in op common.bike
-Ga naar go.common.bike/admin
-Klik op de knop Info bij een locatie
-Voeg nieuwe fietsen toe door te klikken op Nieuwe fiets
-Deze URL's zijn nieuw:
+### Admin App 
 
-go.common.bike/location/
-go.common.bike/location/:locationId
+The admin app makes it possible to manage bikes and provider locations. If you are logged in, you can:
+
+- Go to common.bike/admin
+- Place `admin/` before your path to edit a page. Examples:
+  - common.bike/**admin/**location
+  - common.bike/**admin/**location/:locationId
+  - common.bike/**admin/**bike/:bikeId
 
 ## 4. Development
 
